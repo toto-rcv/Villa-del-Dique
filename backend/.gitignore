@@ -46,3 +46,6 @@ public/uploads/*
 *.db
 *.sqlite
 *.sqlite3
+
+# Script local con la contraseña de la BD
+database/crear-bd.sql
