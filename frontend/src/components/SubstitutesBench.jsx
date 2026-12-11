@@ -50,7 +50,7 @@ const ScrollRow = styled.div`
     border-radius: 3px;
   }
   &::-webkit-scrollbar-thumb {
-    background: rgba(59, 163, 239, 0.5);
+    background: rgba(40, 168, 240, 0.5);
     border-radius: 3px;
   }
 `;
@@ -59,7 +59,7 @@ const Card = styled(motion.button)`
   flex: 0 0 170px;
   scroll-snap-align: start;
   background: linear-gradient(180deg, rgba(26, 107, 181, 0.1), rgba(0, 0, 0, 0.3));
-  border: 1px solid rgba(59, 163, 239, 0.25);
+  border: 1px solid rgba(40, 168, 240, 0.25);
   border-radius: 12px;
   padding: 20px 14px 18px;
   color: #fff;
@@ -103,7 +103,7 @@ const Avatar = styled.div`
   margin: 0 auto 12px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.05);
-  border: 2px solid rgba(59, 163, 239, 0.3);
+  border: 2px solid rgba(40, 168, 240, 0.3);
   display: flex;
   align-items: center;
   justify-content: center;

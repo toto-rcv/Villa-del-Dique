@@ -27,7 +27,7 @@ const Drawer = styled(motion.aside)`
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-left: 1px solid rgba(59, 163, 239, 0.25);
+  border-left: 1px solid rgba(40, 168, 240, 0.25);
 `;
 
 const CloseButton = styled.button`
@@ -124,7 +124,7 @@ const Body = styled.div`
     width: 6px;
   }
   &::-webkit-scrollbar-thumb {
-    background: rgba(59, 163, 239, 0.4);
+    background: rgba(40, 168, 240, 0.4);
     border-radius: 3px;
   }
 `;
@@ -218,8 +218,8 @@ const StatsRow = styled.div`
 `;
 
 const StatBox = styled.div`
-  background: rgba(59, 163, 239, 0.08);
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  background: rgba(40, 168, 240, 0.08);
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 8px;
   padding: 14px 8px;
   text-align: center;

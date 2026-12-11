@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import { motion } from 'framer-motion';
 import Hero from '../components/Hero';
 import NewsSection from '../components/NewsSection';
+import HomeSquad from '../components/HomeSquad';
 import FixturesSection from '../components/FixturesSection';
 import EventsSection from '../components/EventsSection';
 import BochasSection from '../components/BochasSection';
@@ -36,6 +37,7 @@ export default function Home() {
     >
       <Hero />
       <NewsSection />
+      <HomeSquad />
       <FixturesSection />
       <EventsSection />
       <BochasSection />

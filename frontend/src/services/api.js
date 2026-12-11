@@ -7,6 +7,8 @@
 const API_URL =
   process.env.REACT_APP_STRAPI_URL || 'http://localhost:1337';
 
+export const STRAPI_URL = API_URL;
+
 const API_TOKEN = process.env.REACT_APP_STRAPI_TOKEN || null;
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
@@ -85,8 +87,8 @@ export function partidoToFixture(p) {
   if (!p) return null;
   const club = 'Villa del Dique';
   const homeIsClub = p.local;
-  const homeColor = homeIsClub ? '#3BA3EF' : '#e74c3c';
-  const awayColor = homeIsClub ? '#e74c3c' : '#3BA3EF';
+  const homeColor = homeIsClub ? '#28A8F0' : '#e74c3c';
+  const awayColor = homeIsClub ? '#e74c3c' : '#28A8F0';
   const myGoals = homeIsClub ? p.golesLocal : p.golesVisitante;
   const otherGoals = homeIsClub ? p.golesVisitante : p.golesLocal;
   let result = 'draw';

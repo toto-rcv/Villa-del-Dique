@@ -39,7 +39,7 @@ const Title = styled(motion.h1)`
   color: #fff;
   letter-spacing: 5px;
   margin-bottom: 14px;
-  text-shadow: 0 0 40px rgba(59, 163, 239, 0.35);
+  text-shadow: 0 0 40px rgba(40, 168, 240, 0.35);
 `;
 
 const Lead = styled(motion.p)`
@@ -70,7 +70,7 @@ const FilterChip = styled(motion.button)`
     $active
       ? 'linear-gradient(135deg, var(--blue), var(--dark-blue))'
       : 'rgba(255, 255, 255, 0.05)'};
-  border: 1px solid ${({ $active }) => ($active ? 'transparent' : 'rgba(59,163,239,0.25)')};
+  border: 1px solid ${({ $active }) => ($active ? 'transparent' : 'rgba(40,168,240,0.25)')};
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -93,7 +93,7 @@ const Layout = styled.div`
 
 const CalendarWrapper = styled.div`
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 16px;
   padding: 24px;
 `;
@@ -113,8 +113,8 @@ const MonthBar = styled.div`
   }
 
   button {
-    background: rgba(59, 163, 239, 0.12);
-    border: 1px solid rgba(59, 163, 239, 0.3);
+    background: rgba(40, 168, 240, 0.12);
+    border: 1px solid rgba(40, 168, 240, 0.3);
     color: var(--blue);
     width: 38px;
     height: 38px;
@@ -151,13 +151,13 @@ const DayLabel = styled.div`
 const eventGlow = keyframes`
   0%, 100% {
     box-shadow:
-      0 0 8px rgba(59, 163, 239, 0.45),
-      inset 0 0 6px rgba(59, 163, 239, 0.12);
+      0 0 8px rgba(40, 168, 240, 0.45),
+      inset 0 0 6px rgba(40, 168, 240, 0.12);
   }
   50% {
     box-shadow:
-      0 0 18px rgba(59, 163, 239, 0.75),
-      inset 0 0 10px rgba(59, 163, 239, 0.22);
+      0 0 18px rgba(40, 168, 240, 0.75),
+      inset 0 0 10px rgba(40, 168, 240, 0.22);
   }
 `;
 
@@ -166,13 +166,13 @@ const DayCell = styled(motion.button)`
   border-radius: 10px;
   border: ${({ $hasEvents, $isToday, $selected, $isOtherMonth }) => {
     if ($selected) return '1px solid var(--blue)';
-    if ($isToday) return '1px solid rgba(59,163,239,0.5)';
-    if ($hasEvents && !$isOtherMonth) return '2px solid rgba(59, 163, 239, 0.85)';
+    if ($isToday) return '1px solid rgba(40,168,240,0.5)';
+    if ($hasEvents && !$isOtherMonth) return '2px solid rgba(40, 168, 240, 0.85)';
     return '1px solid rgba(255,255,255,0.05)';
   }};
   background: ${({ $selected, $isToday, $isOtherMonth }) => {
     if ($selected) return 'linear-gradient(135deg, var(--blue), var(--dark-blue))';
-    if ($isToday) return 'rgba(59, 163, 239, 0.15)';
+    if ($isToday) return 'rgba(40, 168, 240, 0.15)';
     if ($isOtherMonth) return 'transparent';
     return 'rgba(255, 255, 255, 0.02)';
   }};
@@ -223,7 +223,7 @@ const Dot = styled.span`
 
 const Panel = styled.div`
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 16px;
   padding: 24px;
   min-height: 400px;
@@ -257,8 +257,8 @@ const EventList = styled.div`
 `;
 
 const EventCard = styled(motion.article)`
-  background: linear-gradient(180deg, rgba(59, 163, 239, 0.08), rgba(0, 0, 0, 0.3));
-  border: 1px solid rgba(59, 163, 239, 0.22);
+  background: linear-gradient(180deg, rgba(40, 168, 240, 0.08), rgba(0, 0, 0, 0.3));
+  border: 1px solid rgba(40, 168, 240, 0.22);
   border-left: 4px solid ${({ $kind }) =>
     $kind === 'partido' ? 'var(--blue)' :
     $kind === 'bochas' ? 'var(--bocha-accent, #10B981)' :

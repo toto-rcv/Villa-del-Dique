@@ -27,7 +27,7 @@ const Title = styled(motion.h1)`
   color: #fff;
   letter-spacing: 6px;
   margin-bottom: 14px;
-  text-shadow: 0 0 40px rgba(59, 163, 239, 0.35);
+  text-shadow: 0 0 40px rgba(40, 168, 240, 0.35);
 
   span {
     color: var(--blue);
@@ -60,14 +60,14 @@ const FilterChip = styled(motion.button)`
   background: ${({ $active }) =>
     $active ? 'linear-gradient(135deg, var(--blue), var(--dark-blue))' : 'rgba(255,255,255,0.04)'};
   border: 1px solid
-    ${({ $active }) => ($active ? 'transparent' : 'rgba(59, 163, 239, 0.2)')};
+    ${({ $active }) => ($active ? 'transparent' : 'rgba(40, 168, 240, 0.2)')};
   cursor: pointer;
   transition: transform 0.2s ease, border-color 0.2s ease;
 
   &:hover {
     transform: translateY(-1px);
     color: #fff;
-    border-color: rgba(59, 163, 239, 0.6);
+    border-color: rgba(40, 168, 240, 0.6);
   }
 `;
 

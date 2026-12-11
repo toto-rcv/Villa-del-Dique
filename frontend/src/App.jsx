@@ -5,6 +5,7 @@ import { AnimatePresence } from 'framer-motion';
 import GlobalStyle from './styles/GlobalStyle';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import Intro from './components/Intro';
 import Home from './pages/Home';
 import NewsPage from './pages/NewsPage';
 import NoticiasPage from './pages/NoticiasPage';
@@ -44,6 +45,7 @@ function App() {
   return (
     <BrowserRouter>
       <GlobalStyle />
+      <Intro />
       <ScrollToTop />
       <Navbar />
       <AnimatedRoutes />

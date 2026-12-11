@@ -58,7 +58,7 @@ const SponsorCard = styled(motion.a)`
   align-items: center;
   justify-content: center;
   background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(59, 163, 239, 0.15);
+  border: 1px solid rgba(40, 168, 240, 0.15);
   border-radius: 12px;
   padding: 30px 20px;
   text-decoration: none;
@@ -70,14 +70,14 @@ const SponsorCard = styled(motion.a)`
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at center, rgba(59, 163, 239, 0.08), transparent 70%);
+    background: radial-gradient(circle at center, rgba(40, 168, 240, 0.08), transparent 70%);
     opacity: 0;
     transition: opacity 0.3s ease;
   }
 
   &:hover {
     border-color: var(--blue);
-    box-shadow: 0 10px 30px rgba(59, 163, 239, 0.15);
+    box-shadow: 0 10px 30px rgba(40, 168, 240, 0.15);
     
     &::before {
       opacity: 1;

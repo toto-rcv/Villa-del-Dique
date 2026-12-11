@@ -4,6 +4,7 @@ import { Link, NavLink } from 'react-router-dom';
 import styled, { css } from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaBars, FaTimes } from 'react-icons/fa';
+import SetupDbButton from './SetupDbButton'; // TEMPORAL: sacar junto con el botón
 
 // ── Styled Components ──────────────────────────────────────────────────────────
 
@@ -52,7 +53,7 @@ const LogoBadge = styled.div`
     width: 100%;
     height: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 0 10px rgba(59, 163, 239, 0.4));
+    filter: drop-shadow(0 0 10px rgba(40, 168, 240, 0.4));
   }
 `;
 
@@ -120,6 +121,16 @@ const NavLinkStyled = styled(NavLink)`
   }
 `;
 
+const NavRight = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  @media (max-width: 768px) {
+    gap: 14px;
+  }
+`;
+
 const Hamburger = styled.button`
   display: none;
   background: none;
@@ -147,7 +158,7 @@ const MobileMenu = styled(motion.div)`
   flex-direction: column;
   gap: 4px;
   z-index: 999;
-  border-bottom: 1px solid rgba(59, 163, 239, 0.2);
+  border-bottom: 1px solid rgba(40, 168, 240, 0.2);
 `;
 
 const MobileNavItem = styled(motion.div)`
@@ -223,6 +234,7 @@ export default function Navbar() {
           <LogoText>VILLA DEL<br />DIQUE</LogoText>
         </Logo>
 
+        <NavRight>
         <NavLinks>
           {links.map((link) => (
             <NavItem key={link.to}>
@@ -236,9 +248,13 @@ export default function Navbar() {
           ))}
         </NavLinks>
 
+        {/* TEMPORAL: botón para cargar los datos iniciales en producción */}
+        <SetupDbButton />
+
         <Hamburger onClick={() => setMobileOpen((prev) => !prev)} aria-label="Toggle menu">
           {mobileOpen ? <FaTimes /> : <FaBars />}
         </Hamburger>
+        </NavRight>
       </Nav>
 
       <AnimatePresence>

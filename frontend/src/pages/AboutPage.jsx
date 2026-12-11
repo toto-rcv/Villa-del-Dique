@@ -44,7 +44,7 @@ const Title = styled(motion.h1)`
   letter-spacing: 5px;
   line-height: 1;
   margin-bottom: 24px;
-  text-shadow: 0 0 40px rgba(59, 163, 239, 0.35);
+  text-shadow: 0 0 40px rgba(40, 168, 240, 0.35);
 `;
 
 const HeroLead = styled(motion.p)`
@@ -94,7 +94,7 @@ const Timeline = styled.div`
     bottom: 8px;
     left: 14px;
     width: 2px;
-    background: linear-gradient(180deg, var(--blue), rgba(59, 163, 239, 0.15));
+    background: linear-gradient(180deg, var(--blue), rgba(40, 168, 240, 0.15));
     border-radius: 1px;
   }
 
@@ -123,7 +123,7 @@ const Milestone = styled(motion.div)`
     height: 14px;
     border-radius: 50%;
     background: var(--blue);
-    box-shadow: 0 0 0 4px rgba(59, 163, 239, 0.2);
+    box-shadow: 0 0 0 4px rgba(40, 168, 240, 0.2);
   }
 
   @media (max-width: 640px) {
@@ -154,8 +154,8 @@ const ValuesGrid = styled(motion.div)`
 `;
 
 const ValueCard = styled(motion.div)`
-  background: linear-gradient(180deg, rgba(59, 163, 239, 0.08), rgba(0, 0, 0, 0.3));
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  background: linear-gradient(180deg, rgba(40, 168, 240, 0.08), rgba(0, 0, 0, 0.3));
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 14px;
   padding: 30px 24px;
   position: relative;
@@ -190,8 +190,8 @@ const ValueCard = styled(motion.div)`
 `;
 
 const MissionBlock = styled(motion.div)`
-  background: linear-gradient(135deg, rgba(59, 163, 239, 0.12), rgba(0, 0, 0, 0.4));
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  background: linear-gradient(135deg, rgba(40, 168, 240, 0.12), rgba(0, 0, 0, 0.4));
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 16px;
   padding: 40px;
   display: grid;
@@ -231,7 +231,7 @@ const StatsCol = styled.div`
 
 const StatBlock = styled.div`
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 12px;
   padding: 20px 16px;
   text-align: center;
@@ -261,8 +261,8 @@ const DirectivosGrid = styled(motion.div)`
 `;
 
 const DirectivoCard = styled(motion.div)`
-  background: linear-gradient(180deg, rgba(59, 163, 239, 0.08), rgba(0, 0, 0, 0.3));
-  border: 1px solid rgba(59, 163, 239, 0.2);
+  background: linear-gradient(180deg, rgba(40, 168, 240, 0.08), rgba(0, 0, 0, 0.3));
+  border: 1px solid rgba(40, 168, 240, 0.2);
   border-radius: 16px;
   padding: 28px 22px 24px;
   text-align: center;
@@ -283,7 +283,7 @@ const DirectivoCard = styled(motion.div)`
   &:hover {
     transform: translateY(-6px);
     border-color: var(--blue);
-    box-shadow: 0 16px 40px rgba(59, 163, 239, 0.18);
+    box-shadow: 0 16px 40px rgba(40, 168, 240, 0.18);
   }
 `;
 
@@ -293,7 +293,7 @@ const DirectivoAvatar = styled.div`
   border-radius: 50%;
   margin: 0 auto 18px;
   background: rgba(255, 255, 255, 0.04);
-  border: 3px solid rgba(59, 163, 239, 0.4);
+  border: 3px solid rgba(40, 168, 240, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -337,7 +337,7 @@ const DirectivoRole = styled.span`
   text-transform: uppercase;
   font-weight: 700;
   padding: 5px 12px;
-  background: rgba(59, 163, 239, 0.1);
+  background: rgba(40, 168, 240, 0.1);
   border-radius: 14px;
   margin-bottom: 14px;
 `;

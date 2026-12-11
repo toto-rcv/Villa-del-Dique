@@ -160,7 +160,7 @@ export default function NewsCard({ id, title, excerpt, date, category, isFem, is
             ? '0 20px 60px rgba(192, 132, 252, 0.3)' 
             : isBocha
             ? '0 20px 60px rgba(16, 185, 129, 0.3)'
-            : '0 20px 60px rgba(59, 163, 239, 0.3)';
+            : '0 20px 60px rgba(40, 168, 240, 0.3)';
           const img = el.querySelector('.img-area');
           if(img) img.style.filter = 'brightness(1.1)';
           const arrow = el.querySelector('.cta-arrow');

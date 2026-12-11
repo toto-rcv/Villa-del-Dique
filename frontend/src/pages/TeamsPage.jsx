@@ -5,11 +5,16 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FaFutbol, FaBullseye } from 'react-icons/fa';
 
 import FootballField from '../components/FootballField';
-import SubstitutesBench from '../components/SubstitutesBench';
+import SquadGrid from '../components/SquadGrid';
 import BochasTeam from '../components/BochasTeam';
 import PlayerDrawer from '../components/PlayerDrawer';
 
-import { bochasTeam as staticBochasTeam, formation } from '../data/teamData';
+import {
+  bochasTeam as staticBochasTeam,
+  formation,
+  starters as staticStarters,
+  substitutes as staticSubstitutes,
+} from '../data/teamData';
 import { getJugadores } from '../services/api';
 
 // Adapta un jugador de Strapi al shape que espera FootballField/SubstitutesBench/BochasTeam
@@ -69,7 +74,7 @@ const Title = styled(motion.h1)`
   color: #fff;
   letter-spacing: 6px;
   margin-bottom: 14px;
-  text-shadow: 0 0 40px rgba(59, 163, 239, 0.35);
+  text-shadow: 0 0 40px rgba(40, 168, 240, 0.35);
 
   span {
     color: var(--blue);
@@ -113,7 +118,7 @@ const Tab = styled(motion.button)`
         ? 'transparent'
         : $accent === 'bochas'
         ? 'rgba(16, 185, 129, 0.3)'
-        : 'rgba(59, 163, 239, 0.3)'};
+        : 'rgba(40, 168, 240, 0.3)'};
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -168,9 +173,9 @@ const tabContent = {
 export default function TeamsPage() {
   const [activeTab, setActiveTab] = useState('futbol');
   const [selectedPlayer, setSelectedPlayer] = useState(null);
-  const [starters, setStarters] = useState([]);
-  const [substitutes, setSubstitutes] = useState([]);
-  const [bochasPlayers, setBochasPlayers] = useState([]);
+  const [starters, setStarters] = useState(staticStarters);
+  const [substitutes, setSubstitutes] = useState(staticSubstitutes);
+  const [bochasPlayers, setBochasPlayers] = useState(staticBochasTeam.players || []);
 
   useEffect(() => {
     let cancelled = false;
@@ -179,7 +184,7 @@ export default function TeamsPage() {
     getJugadores({ tipo: 'futbol', estado: 'titular', limit: 30 })
       .then((data) => {
         if (cancelled) return;
-        if (data === null) return; // Strapi caído -> dejar estáticos
+        if (!data || data.length === 0) return; // Strapi caído -> dejar estáticos
         setStarters(data.map(adaptFutbolJugador));
       })
       .catch(() => {});
@@ -188,7 +193,7 @@ export default function TeamsPage() {
     getJugadores({ tipo: 'futbol', estado: 'suplente', limit: 30 })
       .then((data) => {
         if (cancelled) return;
-        if (data === null) return;
+        if (!data || data.length === 0) return;
         setSubstitutes(data.map(adaptFutbolJugador));
       })
       .catch(() => {});
@@ -197,7 +202,7 @@ export default function TeamsPage() {
     getJugadores({ tipo: 'bochas', limit: 30 })
       .then((data) => {
         if (cancelled) return;
-        if (data === null) return;
+        if (!data || data.length === 0) return;
         setBochasPlayers(data.map(adaptBochasJugador));
       })
       .catch(() => {});
@@ -268,7 +273,7 @@ export default function TeamsPage() {
               exit="exit"
             >
               <FieldSection>
-                <Instruction>Toca a un jugador para ver su ficha</Instruction>
+                <Instruction>Tocá un jugador para ver su ficha</Instruction>
                 <FootballField
                   players={starters}
                   formation={formation}
@@ -276,10 +281,10 @@ export default function TeamsPage() {
                 />
               </FieldSection>
 
-              <SubstitutesBench
-                players={substitutes}
-                onPlayerClick={handlePlayerClick}
-                title="Banco de Suplentes"
+              <SquadGrid
+                starters={starters}
+                substitutes={substitutes}
+                onOpen={handlePlayerClick}
               />
             </motion.div>
           ) : (

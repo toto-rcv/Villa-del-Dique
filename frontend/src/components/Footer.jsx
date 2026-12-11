@@ -21,7 +21,7 @@ const FooterWrapper = styled.footer`
     left: 0;
     width: 100%;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(59, 163, 239, 0.3), transparent);
+    background: linear-gradient(90deg, transparent, rgba(40, 168, 240, 0.3), transparent);
   }
 `;
 
@@ -44,7 +44,7 @@ const LogoBadge = styled.div`
     width: 100%;
     height: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 0 20px rgba(59, 163, 239, 0.5));
+    filter: drop-shadow(0 0 20px rgba(40, 168, 240, 0.5));
   }
 `;
 
@@ -117,7 +117,7 @@ const ContactGrid = styled(motion.div)`
   padding: 30px 20px;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(59, 163, 239, 0.15);
+  border: 1px solid rgba(40, 168, 240, 0.15);
 
   @media (max-width: 860px) {
     grid-template-columns: repeat(2, 1fr);
@@ -139,8 +139,8 @@ const ContactItem = styled.div`
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: rgba(59, 163, 239, 0.12);
-    border: 1px solid rgba(59, 163, 239, 0.35);
+    background: rgba(40, 168, 240, 0.12);
+    border: 1px solid rgba(40, 168, 240, 0.35);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -254,16 +254,16 @@ export default function Footer() {
         </NavLinks>
 
         <SocialRow variants={fadeUp}>
-          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(59,163,239,0.6))' }}>
+          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(40,168,240,0.6))' }}>
             <SocialIcon href="#" aria-label="Facebook"><FaFacebook /></SocialIcon>
           </motion.div>
-          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(59,163,239,0.6))' }}>
+          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(40,168,240,0.6))' }}>
             <SocialIcon href="#" aria-label="Instagram"><FaInstagram /></SocialIcon>
           </motion.div>
-          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(59,163,239,0.6))' }}>
+          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(40,168,240,0.6))' }}>
             <SocialIcon href="#" aria-label="Twitter/X"><FaXTwitter /></SocialIcon>
           </motion.div>
-          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(59,163,239,0.6))' }}>
+          <motion.div whileHover={{ scale: 1.2, filter: 'drop-shadow(0 0 8px rgba(40,168,240,0.6))' }}>
             <SocialIcon href="#" aria-label="YouTube"><FaYoutube /></SocialIcon>
           </motion.div>
         </SocialRow>

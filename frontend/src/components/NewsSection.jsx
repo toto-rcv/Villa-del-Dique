@@ -68,7 +68,7 @@ const HeroCard = styled(motion.article)`
 
   &:hover {
     transform: translateY(-6px);
-    box-shadow: 0 28px 70px rgba(59, 163, 239, 0.25);
+    box-shadow: 0 28px 70px rgba(40, 168, 240, 0.25);
 
     .hero-img {
       transform: scale(1.04);
@@ -95,7 +95,7 @@ const HeroImage = styled.div`
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(ellipse at 50% 100%, rgba(59, 163, 239, 0.3) 0%, transparent 65%),
+      radial-gradient(ellipse at 50% 100%, rgba(40, 168, 240, 0.3) 0%, transparent 65%),
       repeating-linear-gradient(
         90deg,
         rgba(255,255,255,0.03) 0px,
@@ -251,7 +251,7 @@ const ViewAllButton = styled.button`
   &:hover {
     background: var(--blue);
     transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(59, 163, 239, 0.35);
+    box-shadow: 0 10px 30px rgba(40, 168, 240, 0.35);
   }
 
   svg {

@@ -18,7 +18,7 @@ const CardContainer = styled(motion.div)`
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(800px circle at top center, rgba(59, 163, 239, 0.04), transparent 40%);
+    background: radial-gradient(800px circle at top center, rgba(40, 168, 240, 0.04), transparent 40%);
     pointer-events: none;
   }
 
@@ -157,7 +157,7 @@ export default function FixtureCard({ data, isFem, isBocha }) {
       whileHover={{ 
         scale: 1.03, 
         borderColor: accentColor,
-        boxShadow: `0 10px 30px ${isFem ? 'rgba(192,132,252,0.15)' : isBocha ? 'rgba(16,185,129,0.15)' : 'rgba(59,163,239,0.15)'}`
+        boxShadow: `0 10px 30px ${isFem ? 'rgba(192,132,252,0.15)' : isBocha ? 'rgba(16,185,129,0.15)' : 'rgba(40,168,240,0.15)'}`
       }}
     >
       <BadgeHeader>
