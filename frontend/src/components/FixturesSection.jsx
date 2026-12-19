@@ -90,12 +90,12 @@ export default function FixturesSection() {
 
   useEffect(() => {
     let cancelled = false;
-    // Últimos 3 partidos finalizados de fútbol
-    getPartidos({ categoria: 'futbol', estado: 'finalizado', limit: 3 })
+    // Últimos 3 partidos finalizados de la Primera (la API los devuelve del más viejo al más nuevo)
+    getPartidos({ categoria: 'Primera Masculino', estado: 'finalizado', limit: 100 })
       .then((data) => {
         if (cancelled) return;
-        if (data === null) return; // Strapi caído -> mantener estáticos
-        const recent = [...data].reverse().slice(0, 3);
+        if (!data || data.length === 0) return; // Strapi caído o sin datos -> mantener estáticos
+        const recent = data.slice(-3).reverse();
         setFixtures(recent.map(partidoToFixture).filter(Boolean));
       })
       .catch(() => {});

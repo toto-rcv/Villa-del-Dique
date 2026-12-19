@@ -399,6 +399,7 @@ export default function EventsSection() {
             title: e.title,
             excerpt: e.description,
             date: formatDateAR(e.date),
+            rawDate: e.date,
             location: e.location,
             category: e.category || 'Evento',
             featured: !!e.featured,
@@ -411,10 +412,17 @@ export default function EventsSection() {
     return () => { cancelled = true; };
   }, []);
 
-  // El destacado: el primero con featured=true, o si no hay, el más próximo en fecha
+  // El destacado: el próximo evento marcado como destacado; si ya pasaron todos,
+  // el destacado más reciente; si no hay ninguno marcado, el más nuevo en fecha.
   const featured = useMemo(() => {
-    const flagged = eventos.find((e) => e.featured);
-    if (flagged) return flagged;
+    const ts = (e) => new Date(e.rawDate).getTime() || 0;
+    const flagged = eventos.filter((e) => e.featured);
+    if (flagged.length) {
+      const now = Date.now();
+      const upcoming = flagged.filter((e) => ts(e) >= now).sort((a, b) => ts(a) - ts(b));
+      if (upcoming.length) return upcoming[0];
+      return [...flagged].sort((a, b) => ts(b) - ts(a))[0];
+    }
     const sorted = [...eventos].sort(
       (a, b) => parseDateForSort(b.date) - parseDateForSort(a.date)
     );

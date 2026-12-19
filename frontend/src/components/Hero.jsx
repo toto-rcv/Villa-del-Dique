@@ -99,13 +99,13 @@ const CrestFloat = styled(motion.div)`
   position: absolute;
   right: 8%;
   top: 50%;
-  margin-top: -160px;
+  margin-top: -192px;
   z-index: 2;
   filter: drop-shadow(0 40px 60px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 80px rgba(40, 168, 240, 0.35));
 
   @media (max-width: 900px) {
     right: 50%;
-    margin-right: -70px;
+    margin-right: -78px;
     top: 120px;
     margin-top: 0;
   }
@@ -459,7 +459,7 @@ export default function Hero() {
 
       <CrestFloat style={{ x: crestX, y: crestY, rotateY: crestRY, rotateX: crestRX, transformPerspective: 900 }}>
         <motion.div animate={{ y: [0, -14, 0] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}>
-          <Escudo size={typeof window !== 'undefined' && window.innerWidth < 900 ? 130 : 260} animated delay={0.3} />
+          <Escudo size={typeof window !== 'undefined' && window.innerWidth < 900 ? 156 : 312} animated delay={0.3} />
         </motion.div>
       </CrestFloat>
 

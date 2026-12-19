@@ -122,10 +122,10 @@ export default function BochasSection() {
       })
       .catch(() => {});
 
-    getPartidos({ categoria: 'bochas', estado: 'finalizado', limit: 3 })
+    getPartidos({ categoria: 'Bochas', estado: 'finalizado', limit: 100 })
       .then((data) => {
         if (cancelled || data === null) return;
-        const recent = [...data].reverse().slice(0, 3);
+        const recent = data.slice(-3).reverse();
         setFixtures(recent.map(partidoToFixture).filter(Boolean));
       })
       .catch(() => {});

@@ -114,14 +114,16 @@ const LogoPlaceholder = styled.div`
 `;
 
 const LogoImage = styled.img`
-  width: 80px;
+  /* los logos suelen ser apaisados: se muestran enteros sobre fondo blanco, sin recortar */
+  width: 132px;
   height: 80px;
-  border-radius: 50%;
-  object-fit: cover;
+  padding: 8px 10px;
+  border-radius: 12px;
+  object-fit: contain;
   margin-bottom: 16px;
   z-index: 1;
   transition: transform 0.3s ease;
-  background: rgba(255, 255, 255, 0.05);
+  background: #fff;
 
   ${SponsorCard}:hover & {
     transform: scale(1.1);

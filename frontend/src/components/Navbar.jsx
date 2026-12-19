@@ -4,7 +4,6 @@ import { Link, NavLink } from 'react-router-dom';
 import styled, { css } from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaBars, FaTimes } from 'react-icons/fa';
-import SetupDbButton from './SetupDbButton'; // TEMPORAL: sacar junto con el botón
 
 // ── Styled Components ──────────────────────────────────────────────────────────
 
@@ -248,8 +247,6 @@ export default function Navbar() {
           ))}
         </NavLinks>
 
-        {/* TEMPORAL: botón para cargar los datos iniciales en producción */}
-        <SetupDbButton />
 
         <Hamburger onClick={() => setMobileOpen((prev) => !prev)} aria-label="Toggle menu">
           {mobileOpen ? <FaTimes /> : <FaBars />}
