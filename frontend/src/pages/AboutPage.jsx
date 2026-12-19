@@ -14,6 +14,7 @@ import {
 } from 'react-icons/fa';
 import { getDirectivos } from '../services/api';
 
+
 const PageContainer = styled(motion.main)`
   min-height: 100vh;
   padding: 120px 0 80px;

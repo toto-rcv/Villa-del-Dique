@@ -23,6 +23,7 @@ const MESES = {
 function parseSpanishDate(str, hour = '19:00') {
   if (!str) return null;
   const parts = str.trim().toLowerCase().split(/\s+/);
+  
   if (parts.length < 3) return null;
   const day = parts[0].padStart(2, '0');
   const monthKey = parts[1].replace('.', '').slice(0, 3);
